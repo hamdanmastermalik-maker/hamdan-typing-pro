@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAMDEX TYPING PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>HAMDEX <span>TYPING PRO</span></h1>
+    <p>Learn Faster. Type Smarter. Improve Every Day.</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('test')">Speed Test</button>
+    <button onclick="showPage('lessons')">Lessons</button>
+    <button onclick="showPage('practice')">Practice</button>
+    <button onclick="showPage('progress')">My Progress</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+    <h2>Welcome to HAMDEX TYPING PRO</h2>
+    <p>Improve your typing speed and accuracy with guided lessons and daily practice.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Speed Test</h3>
+            <p>Measure your typing speed.</p>
+            <button onclick="showPage('test')">Start Test</button>
+        </div>
+
+        <div class="card">
+            <h3>Typing Lessons</h3>
+            <p>Learn keyboard typing step by step.</p>
+            <button onclick="showPage('lessons')">Start Learning</button>
+        </div>
+
+        <div class="card">
+            <h3>Practice</h3>
+            <p>Improve with typing exercises.</p>
+            <button onclick="showPage('practice')">Practice Now</button>
+        </div>
+    </div>
+</section>
+
+<section id="test" class="page">
+    <h2>Typing Speed Test</h2>
+
+    <select id="duration">
+        <option value="30">30 Seconds</option>
+        <option value="60">60 Seconds</option>
+        <option value="120">120 Seconds</option>
+    </select>
+
+    <h3 id="timer">Time: 30</h3>
+
+    <p id="testText" class="text-box">
+        Learning to type faster requires patience and regular practice.
+    </p>
+
+    <textarea id="typingInput" placeholder="Start typing here..." disabled></textarea>
+
+    <div class="stats">
+        <h3>WPM: <span id="wpm">0</span></h3>
+        <h3>Accuracy: <span id="accuracy">100%</span></h3>
+    </div>
+
+    <button onclick="startTest()">Start Test</button>
+    <button onclick="resetTest()">Restart</button>
+    <h3 id="result"></h3>
+</section>
+
+<section id="lessons" class="page">
+    <h2>Typing Lessons</h2>
+    <p>Complete these lessons in order to build your typing skills.</p>
+    <div id="lessonList"></div>
+    <h3 id="lessonTitle"></h3>
+    <p id="lessonDescription"></p>
+    <p id="lessonTarget"></p>
+    <textarea id="lessonInput" placeholder="Practice the lesson here..."></textarea>
+    <button onclick="checkLesson()">Check Lesson</button>
+    <p id="lessonResult"></p>
+</section>
+
+<section id="practice" class="page">
+    <h2>Typing Practice</h2>
+    <p>Choose your practice level.</p>
+
+    <select id="practiceLevel">
+        <option value="easy">Beginner</option>
+        <option value="medium">Intermediate</option>
+        <option value="hard">Advanced</option>
+    </select>
+
+    <p id="practiceText" class="text-box">Choose a level to begin.</p>
+    <textarea id="practiceInput" placeholder="Type the text here..."></textarea>
+    <button onclick="newPractice()">New Exercise</button>
+    <p id="practiceResult"></p>
+</section>
+
+<section id="progress" class="page">
+    <h2>My Progress</h2>
+    <div class="card">
+        <h3>Best WPM</h3>
+        <h1 id="bestWpm">0</h1>
+    </div>
+    <div class="card">
+        <h3>Completed Lessons</h3>
+        <h1 id="completedLessons">0</h1>
+    </div>
+    <p>Keep practising to improve your results!</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 HAMDEX TYPING PRO | Created & Owned by HAMDEX</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

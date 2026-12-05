@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080f20;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: #101d38;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #42a5ff;
+}
+
+header span {
+    color: white;
+}
+
+header p {
+    margin-top: 10px;
+    color: #b8c9df;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px;
+    background: #142440;
+}
+
+button {
+    background: #1685ed;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0064c7;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+h2 {
+    color: #42a5ff;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #142440;
+    padding: 25px;
+    border-radius: 14px;
+    margin: 15px 0;
+    border: 1px solid #28466e;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #42a5ff;
+}
+
+.card button {
+    margin-top: 15px;
+}
+
+.text-box {
+    background: #142440;
+    padding: 22px;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    background: #101d38;
+    color: white;
+    border: 2px solid #28466e;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 17px;
+    margin: 15px 0;
+    resize: vertical;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #42a5ff;
+}
+
+select {
+    padding: 12px;
+    background: #142440;
+    color: white;
+    border: 1px solid #42a5ff;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.stats {
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.stats h3 {
+    color: #42a5ff;
+}
+
+#lessonList button {
+    margin: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101d38;
+    color: #b8c9df;
+    margin-top: 50px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav button {
+        flex: 1 1 40%;
+    }
+}
